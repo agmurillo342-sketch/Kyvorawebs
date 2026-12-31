@@ -13,3 +13,42 @@
 @media(max-width:850px){.hero-orb{right:-100px;top:220px;opacity:.32}.hero h1{max-width:700px}.section-title-row{align-items:start;flex-direction:column}.section-title-row>p{max-width:460px}.about-grid{gap:7%}.process-steps{grid-template-columns:repeat(2,1fr);row-gap:35px}}
 @media(max-width:640px){.announcement{font-size:8px;padding:0 5%;letter-spacing:.05em}.announcement-right{display:none}.site-header{height:70px;padding:0 5.5%}.wordmark{font-size:31px}.menu-toggle{display:flex;flex-direction:column;gap:6px;background:none;border:0;padding:10px;z-index:2}.menu-toggle i{width:23px;height:1px;background:#f5f4ed;display:block;transition:transform .2s}.menu-toggle[aria-expanded=true] i:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] i:last-child{transform:translateY(-3.5px) rotate(-45deg)}.main-nav{display:none;position:absolute;top:69px;left:0;right:0;background:#151712;padding:23px 5.5% 28px;flex-direction:column;align-items:stretch;gap:23px;border-bottom:1px solid var(--line)}.main-nav.open{display:flex}.nav-cta{text-align:center}.hero{min-height:700px}.hero-inner{padding:54px 0 20px}.eyebrow{font-size:8px}.eyebrow span:last-child{display:none}.hero h1{font-size:clamp(47px,12vw,68px);margin-top:85px;letter-spacing:-.08em}.hero-orb{width:240px;height:240px;top:280px;right:-110px}.orb-core{width:95px;height:95px}.orb-ring{inset:17px}.hero-bottom{display:block;margin-top:32px}.hero-copy{font-size:14px;max-width:380px}.hero-actions{margin-top:27px;align-items:center;justify-content:space-between;gap:15px}.button{padding:15px 14px;gap:20px}.text-link{font-size:10px}.hero-index{margin-top:74px;font-size:7px}.hero-index span:nth-child(2){display:none}.section-wrap{width:89%}.intro{padding:90px 0}.section-kicker{font-size:8px}.intro-content{display:block;margin-top:50px}.big-statement{font-size:39px}.intro-note{margin-top:27px}.services,.work{padding-bottom:95px}.section-title-row{margin:50px 0 35px}.section-title-row h2{font-size:47px}.service-row{grid-template-columns:35px 1fr 25px;gap:12px;padding:22px 2px}.service-row h3{font-size:17px}.service-row p{font-size:11px}.project-grid{grid-template-columns:1fr;gap:30px}.project-large{grid-row:auto}.project-visual,.project-large .project-visual{height:330px}.project-visual img,.project-large .project-visual img{max-width:65%;max-height:53%}.about{padding-bottom:90px}.about-grid{grid-template-columns:1fr;gap:34px;margin:55px 0}.about-heading h2{font-size:42px}.about-copy{padding-top:0}.about-bottom{font-size:7px;gap:10px;flex-wrap:wrap}.about-bottom span:last-child{width:100%}.process{padding:30px 0 95px}.process-steps{grid-template-columns:1fr 1fr;gap:20px 15px}.process-steps h3{font-size:16px;margin:25px 0 10px}.process-steps p{font-size:11px}.contact{padding:65px 5.5%}.contact h2{font-size:45px;margin:55px 0 35px}.contact-bottom{display:block}.contact-bottom p{margin-bottom:25px}.footer-top{grid-template-columns:1fr;gap:17px;padding-bottom:35px}.footer-top p{margin:0}.footer-contact{justify-self:start}.footer-bottom{gap:12px;flex-wrap:wrap;font-size:7px}.footer-bottom span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Refuerzo comercial: alcance, casos y preguntas frecuentes */
+.service-includes{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;margin-top:55px;padding:38px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.service-includes-intro>span,.case-summary>span{font-size:9px;letter-spacing:.13em;color:var(--acid);font-weight:700}
+.service-includes-intro h3{font:600 clamp(25px,3vw,38px)/1.12 Manrope;letter-spacing:-.055em;margin:20px 0 12px}
+.service-includes-intro p,.scope-note{font-size:12px;line-height:1.8;color:#999b92;max-width:390px}
+.deliverable-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.deliverable-list li{position:relative;padding:13px 0 13px 22px;border-bottom:1px solid var(--line);font-size:12px;line-height:1.55;color:#d4d5ce}
+.deliverable-list li:before{content:"+";position:absolute;left:0;color:var(--acid)}
+.scope-note{max-width:850px;margin:18px 0 0}
+.case-summary{padding:20px 2px 0;border-top:1px solid var(--line);margin-top:18px}
+.case-summary p,.project-description{font-size:12px;line-height:1.75;color:#a7a99f}
+.case-summary ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.case-summary li{font-size:11px;color:#d4d5ce;padding-left:14px;position:relative}
+.case-summary li:before{content:"↗";position:absolute;left:0;color:var(--acid)}
+.project-description{margin:15px 2px 0;max-width:520px}
+.process-promise{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;margin-top:48px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-promise strong{font:600 20px Manrope;letter-spacing:-.04em}
+.process-promise p{font-size:12px;line-height:1.8;color:#999b92;margin:0;max-width:680px}
+.faq{padding:35px 0 125px}
+.faq .section-title-row{margin-bottom:45px}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line);padding:0 4px}
+.faq-list summary{list-style:none;cursor:pointer;position:relative;padding:22px 42px 22px 0;font:600 17px Manrope;letter-spacing:-.025em}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:8px;top:17px;color:var(--acid);font:400 25px Manrope;transition:transform .2s}
+.faq-list details[open] summary:after{transform:rotate(45deg)}
+.faq-list details p{max-width:800px;margin:0;padding:0 42px 22px 0;color:#a7a99f;font-size:12px;line-height:1.85}
+.faq-contact{font-size:12px;color:#a7a99f;margin-top:24px}
+.faq-contact a{color:var(--acid);font-weight:700;margin-left:5px}
+@media(max-width:700px){
+ .service-includes{grid-template-columns:1fr;gap:25px;margin-top:35px;padding:28px 0}
+ .deliverable-list{grid-template-columns:1fr}
+ .case-summary ul{grid-template-columns:1fr}
+ .process-promise{grid-template-columns:1fr;gap:12px;margin-top:32px}
+ .faq{padding:15px 0 90px}
+ .faq-list summary{font-size:15px;padding:20px 38px 20px 0}
+ .faq-list details p{padding-right:12px}
+}
